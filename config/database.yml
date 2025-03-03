@@ -81,18 +81,16 @@ test:
 production:
   primary: &primary_production
     <<: *default
-    database: yoezer_hotel_production
-    username: yoezer_hotel
-    password: <%= ENV["YOEZER_HOTEL_DATABASE_PASSWORD"] %>
+    database: yoezer_hotel_development
   cache:
     <<: *primary_production
-    database: yoezer_hotel_production_cache
+    database: yoezer_hotel_development
     migrations_paths: db/cache_migrate
   queue:
     <<: *primary_production
-    database: yoezer_hotel_production_queue
+    database: yoezer_hotel_development
     migrations_paths: db/queue_migrate
   cable:
     <<: *primary_production
-    database: yoezer_hotel_production_cable
+    database: yoezer_hotel_development
     migrations_paths: db/cable_migrate

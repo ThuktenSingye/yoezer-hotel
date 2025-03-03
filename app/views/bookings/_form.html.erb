@@ -2,7 +2,6 @@
   <div  class="flex flex-col lg:flex-row lg:justify-center lg:items-center gap-4" data-controller="date-validation">
     <%= f.text_field :checkin_date,
                      data: { controller: "flatpickr", flatpickr_date_format: "Y-m-d", flatpickr_min_date: Date.today.strftime("%Y-%m-%d"), date_validation_target: "checkinDate"},
-
                      class: "user-reservation-input-field ", placeholder: "CheckIn"%>
     <%= f.text_field :checkout_date,
                      data: { controller: "flatpickr", flatpickr_date_format: "Y-m-d", flatpickr_min_date: Date.tomorrow.strftime("%Y-%m-%d"), date_validation_target: "checkoutDate" },

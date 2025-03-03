@@ -5,7 +5,7 @@
 # docker build -t yoezer_hotel .
 # docker run -d -p 80:80 -e RAILS_MASTER_KEY=<value from config/master.key> --name yoezer_hotel yoezer_hotel
 
-# For a containerized dev environment, see Dev Containers: https://guides.rubyonrails.org/getting_started_with_devcontainer.html
+    # For a containerized dev environment, see Dev Containers: https://guides.rubyonrails.org/getting_started_with_devcontainer.html
 
 # Make sure RUBY_VERSION matches the Ruby version in .ruby-version
 ARG RUBY_VERSION=3.3.6
